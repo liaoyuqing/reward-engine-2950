@@ -1,0 +1,2 @@
+scanned 11 files: __init__.py, __main__.py, api.py, calc.py, calculator.py, db.py, models.py, rules.py, service.py, settings.py, statuses.py
+PASS: no float literal, true division, float()/round()/Decimal/Fraction in reward_engine/

@@ -1,0 +1,6 @@
+# raw grep: float/round/Decimal/Fraction tokens in reward_engine/*.py (expect 0)
+matches=0
+# positive control: same pattern against a file that does contain a float
+control_matches=1 -> x = paid * 0.25
+# python: count True-division nodes and float constants in reward_engine/ via AST (expect 0 0)
+files=11 truediv_nodes=0 float_constants=0

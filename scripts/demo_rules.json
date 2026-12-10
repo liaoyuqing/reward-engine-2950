@@ -1,0 +1,8 @@
+{
+  "items": [
+    {"product_code": "PRD-ANNUAL", "rule_type": "percentage", "min_paid_fen": 0, "rate_bp": 250, "cap_fen": 0},
+    {"product_code": "PRD-ROOM", "rule_type": "fixed", "min_paid_fen": 500000, "amount_fen": 30000, "cap_fen": 50000}
+  ],
+  "tiers": [{"min_count": 1, "multiplier_bp": 10000}, {"min_count": 6, "multiplier_bp": 12000}],
+  "points_per_fen": 2500
+}

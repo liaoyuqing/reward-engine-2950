@@ -1,0 +1,24 @@
+﻿[migration] schema clawhunt_2950_mig created ->
+python : INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+At line:1 char:249
++ ... ONPATH='.'; python 'E:\AI接单\Clawhunt\delivery\work\2950\_mig_check.py ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (INFO  [alembic....PostgresqlImpl.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade  -> 0001_reward_engine, reward engine tables: referral_reports, rewar
+d_rule_versions, conversions, reward_items
+[migration] alembic -x db_schema=clawhunt_2950_mig upgrade head exit=0
+[migration] tables = ['alembic_version', 'conversions', 'referral_reports', 'reward_items', 'reward_rule_versions']
+[migration] alembic_version = 0001_reward_engine
+[migration] index: conversions_pkey => CREATE UNIQUE INDEX conversions_pkey ON clawhunt_2950_mig.conversions USING btree (id)
+[migration] index: ix_conversions_report_time => CREATE INDEX ix_conversions_report_time ON clawhunt_2950_mig.conversions USING btree (report_id, converted_at)
+[migration] index: referral_reports_pkey => CREATE UNIQUE INDEX referral_reports_pkey ON clawhunt_2950_mig.referral_reports USING btree (id)
+[migration] index: reward_items_pkey => CREATE UNIQUE INDEX reward_items_pkey ON clawhunt_2950_mig.reward_items USING btree (id)
+[migration] index: reward_rule_versions_pkey => CREATE UNIQUE INDEX reward_rule_versions_pkey ON clawhunt_2950_mig.reward_rule_versions USING btree (id)
+[migration] index: uq_conversions_no => CREATE UNIQUE INDEX uq_conversions_no ON clawhunt_2950_mig.conversions USING btree (conversion_no)
+[migration] index: uq_referral_reports_no => CREATE UNIQUE INDEX uq_referral_reports_no ON clawhunt_2950_mig.referral_reports USING btree (report_no)
+[migration] index: uq_reward_items_conversion => CREATE UNIQUE INDEX uq_reward_items_conversion ON clawhunt_2950_mig.reward_items USING btree (conversion_id)
+[migration] index: uq_reward_rule_versions_version => CREATE UNIQUE INDEX uq_reward_rule_versions_version ON clawhunt_2950_mig.reward_rule_versions USING btree (version)
+[migration] schema clawhunt_2950_mig dropped; result PASS
