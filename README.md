@@ -84,7 +84,7 @@ python tools/count_float_nodes.py       # 打印 truediv 节点数与浮点常�
 
 ```bash
 export DATABASE_URL='postgresql+psycopg://user:pass@host:5432/db'
-python scripts/demo_e2e.py
+python -m scripts.demo_e2e
 ```
 
 脚本自建 schema、建表、灌一份虚构规则与一次转化，然后对同一转化调用两次 HTTP 接口，

@@ -1,4 +1,4 @@
-﻿[migration] schema clawhunt_2950_mig created ->
+[migration] schema clawhunt_2950_mig created ->
 python : INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
 At line:1 char:249
 + ... ONPATH='.'; python 'E:\AI接单\Clawhunt\delivery\work\2950\_mig_check.py ...

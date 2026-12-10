@@ -9,6 +9,7 @@ import json
 import os
 import sys
 import uuid
+from pathlib import Path
 from datetime import datetime, timezone
 
 import sqlalchemy as sa
@@ -45,7 +46,9 @@ def main() -> int:
     )
     version = RewardRuleVersionRow(
         id=uuid.uuid4(), org_id=org, site_id=site, version=1,
-        config_json=json.load(open(os.path.join(os.path.dirname(__file__), "demo_rules.json"), encoding="utf-8")),
+        config_json=json.loads(
+            (Path(__file__).with_name("demo_rules.json")).read_text(encoding="utf-8")
+        ),
         effective_from=datetime(2026, 1, 1, tzinfo=timezone.utc), created_by="demo",
     )
     session.add_all([report, conv, version])
